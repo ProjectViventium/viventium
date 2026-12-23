@@ -1,3 +1,5 @@
+The newest version is [Viventium AI](https://github.com/ProjectViventium/viventium-ai).
+
 # Viventium
 
 **A user-owned exocortex for becoming and owning your highest possible intelligence.**
