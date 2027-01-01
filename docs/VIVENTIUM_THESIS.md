@@ -48,7 +48,7 @@ Local ownership does not mean pretending a laptop always beats a frontier data c
 
 ## Memory is table stakes
 
-Memory, retrieval, voice, personality and agent orchestration are required. They are not the thesis and they are not a moat.
+Memory, retrieval, voice, personality and agent orchestration are required. They are not the thesis.
 
 A system can remember every goal you stated while doing nothing when you abandon it. It can reproduce your preferences while reinforcing your worst habits. It can know your history while learning nothing from the consequences of its own advice.
 
@@ -90,14 +90,6 @@ Viventium must repeatedly:
 It must remove more cognitive burden than it creates. Greater authority must be earned through demonstrated reliability and remain revocable.
 
 If it only remembers, chats, appears alive or routes tasks to another agent, it is a wrapper.
-
-## The moat, if earned
-
-The user's moat is the life-shaped intelligence produced through years of decisions, corrections, interventions and consequences. Another system can import files and use the same model. It cannot manufacture the history through which an intelligence learned when to act, challenge, ask or remain silent for one particular human.
-
-Viventium's moat is not lock-in. If the user cannot export the accumulated mind, the product has betrayed the thesis.
-
-The hard-to-copy capability is learning from lived outcomes better than alternatives while keeping the accumulated mind portable and the human in control.
 
 ## Build principles
 
